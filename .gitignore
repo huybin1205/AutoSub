@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Downloaded AI models (auto-downloaded on first run)
+models/
+
+# Local user config (may contain API keys) & runtime logs
+config.json
+autosub.log
+*.log
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
